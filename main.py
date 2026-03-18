@@ -1,6 +1,6 @@
-from configurations import GameConfigurations
-from board import Board
-from ai import choose_move
+from Game_files.configurations import GameConfigurations
+from Game_files.board import Board
+from Game_files.ai import choose_move
 
 HUMAN = 'X'
 COMPUTER = 'O'
