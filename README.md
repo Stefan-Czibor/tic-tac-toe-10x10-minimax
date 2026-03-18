@@ -6,4 +6,4 @@ Zápočtový program pro Programování 1
 2. Spuštění: `python main.py`
 
 ## Dokumentace
-Podrobná dokumentace se nachází v adresáři `docs/`
+Podrobná dokumentace se nachází v adresáři `Documents/`
