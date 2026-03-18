@@ -1,6 +1,6 @@
 import math
-from evaluator import evaluate_board
-from move_generator import generate_candidate_move
+from Game_files.evaluator import evaluate_board
+from Game_files.move_generator import generate_candidate_move
 
 def minimax_alpha_beta(board, depth, alpha, beta, maximazing, me, opp, radius):
     winner = board.winner()     # me/computer/none
