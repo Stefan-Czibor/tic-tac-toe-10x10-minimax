@@ -1,0 +1,29 @@
+Programátorská dokumentace – Piškvorky 10x10
+Struktura projektu
+Program je rozdělen do modulů (Game_files) pro oddělení logiky a rozhraní:
+
+main.py: Herní smyčka a komunikace s uživatelem.
+
+board.py: Správa 2D matice, kontrola vítěze a step_back pro backtracking.
+
+ai.py: Algoritmus Minimax s Alpha-beta prořezáváním.
+
+evaluator.py: Heuristické ohodnocení stavu desky.
+
+move_generator.py: Generování tahů v blízkém okolí (radius) pro zrychlení výpočtu.
+
+configurations.py: Nastavení parametrů hry.
+
+Algoritmus AI
+Základem je Minimax, který hledá nejlepší tah v rámci nastavené hloubky.
+
+Alpha-beta pruning: Optimalizace, která zahazuje větve stromu, které nemohou ovlivnit výsledek, čímž zrychluje výpočet.
+
+Heuristika: Pokud algoritmus nedosáhne konce hry, ohodnotí pozici pomocí funkce, která exponenciálně boduje délku řad.
+
+Radius: AI zvažuje pouze volná pole v okolí již zahraných tahů, což drasticky snižuje větvení stromu.
+
+Implementační detaily
+Backtracking: Místo kopírování celé desky v každém kroku rekurze se využívá metoda step_back, která vrací stav matice zpět.
+
+Řazení tahů: Kandidátní tahy jsou řazeny od středu, což zvyšuje efektivitu Alpha-beta prořezávání.
