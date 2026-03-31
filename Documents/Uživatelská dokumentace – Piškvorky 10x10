@@ -1,0 +1,26 @@
+Uživatelská dokumentace – Piškvorky 10x10
+
+Tento program je konzolová verze hry Piškvorky na čtvercové desce. Hlavním lákadlem je možnost hrát proti inteligentnímu algoritmu, který využívá pokročilé prohledávání stavového prostoru.
+
+Spuštění a ovládání:
+
+1) Hra se spouští v příkazové řádce (CLI) příkazem python main.py.
+2) Po spuštění má uživatel možnost zvolit herní režim (Hráč vs. AI nebo AI vs. AI)
+3) Konfigurace: Stisknutím klávesy Enter potvrdíte výchozí hodnoty (deska 10x10, výhra na 5 symbol,...). 
+4) Samotné hraní probíhá zadáváním souřadnic ve formátu řádek sloupec (např. 5 5). Deska se po každém tahu překreslí a zobrazí aktuální stav.
+5) Pokud si hráč neví rady s formátem, může použít příkaz help. 
+Hru lze kdykoli ukončit příkazem quit.
+
+Pravidla:
+1) Cílem je vytvořit řadu 5 symbolů (standardně).
+2) Hráč používá symbol X, počítač symbol O.
+3) Vyhrát lze vodorovně, svisle i diagonálně.
+4) Pokud je celá plocha zaplněna bez vítěze, hra končí remízou.
+
+Poznámky:
+Program kontroluje platnost vstupů. Pokud zadáte neexistující souřadnice nebo obsazené pole, budete vyzváni k novému zadání
+
+Známé nedostatky:
+1) Při velmi vysoké hloubce výpočtu (depth > 4) může odezva AI trvat déle.
+2) Uživatelské rozhraní je pouze textové, což může být pro někoho méně
+   přehledné než grafické GUI.
